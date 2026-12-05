@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>FCS logo</title>
+  <path fill="#000" d="M13 0 Q15 0 19 1 L242 27 Q256 29 256 45 L256 239 Q256 256 242 256 L14 228 Q0 226 0 211 L0 17 Q0 0 13 0Z"/>
+  <g fill="#fff">
+    <path d="M60.5 20.5 L203 37.2 V236.5 L60.5 219.5Z"/>
+    <path d="M10.5 69.5 L50 74.2 V168 L10.5 163.5Z"/>
+    <path d="M213.5 93.5 L245.5 97.2 V191 L213.5 187.3Z"/>
+  </g>
+  <g fill="#d08916">
+    <path d="M13 15 Q10.5 14.7 10.5 18 V56 L50 60.8 V19.3Z"/>
+    <path d="M213.5 38.5 L242.5 42 Q245.5 42.3 245.5 45.5 V83.8 L213.5 80Z"/>
+    <path d="M10.5 177 L50 181.5 V218.2 L13.5 214 Q10.5 213.7 10.5 210.5Z"/>
+    <path d="M213.5 201 L245.5 204.8 V238.5 Q245.5 242 242 241.5 L213.5 238Z"/>
+  </g>
+  <g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="10" d="M86 83 V124 M176 94 V134"/>
+    <path stroke-width="10.5" d="M116.5 143.5 C116 161 122.5 178 132.5 178.5 C142 179 146.5 163 145.5 146.5"/>
+  </g>
+</svg>
